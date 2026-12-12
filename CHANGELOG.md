@@ -4,6 +4,13 @@ All notable changes to this repository are recorded here. The file is generated 
 [release-please](https://github.com/googleapis/release-please) from Conventional Commit
 messages; do not edit it by hand.
 
+## [0.3.0](https://github.com/octamagic/tf-tools/compare/v0.2.0...v0.3.0) (2026-12-12)
+
+
+### Features
+
+* **aws:** dynamodb-table module and ecs-service track_latest_task_definition ([#24](https://github.com/octamagic/tf-tools/issues/24)) ([7b26c49](https://github.com/octamagic/tf-tools/commit/7b26c499fe78cd6c80e18a67f8019de6de9f7f50))
+
 ## [0.2.0](https://github.com/patrickisgreat/tf-tools/compare/v0.1.0...v0.2.0) (2026-10-21)
 
 
