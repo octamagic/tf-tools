@@ -76,6 +76,7 @@ terraform plan
 <!-- BEGIN_CATALOG -->
 | Module | Provider | Status | Description |
 |--------|----------|--------|-------------|
+| [`aws/access-analyzer`](modules/aws/access-analyzer) | AWS | **beta** | IAM Access Analyzer — free external-access findings, optional paid unused-access analysis |
 | [`aws/alb`](modules/aws/alb) | AWS | stable | Application load balancer with target group, listeners, TLS redirect and security group |
 | [`aws/alb-alarms`](modules/aws/alb-alarms) | AWS | stable | CloudWatch alarms for a service behind an ALB — 5xx rate, latency percentile, unhealthy hosts |
 | [`aws/dynamodb-table`](modules/aws/dynamodb-table) | AWS | stable | DynamoDB table with on-demand billing, PITR, SSE and deletion protection by default |
@@ -84,7 +85,9 @@ terraform plan
 | [`aws/ecs-cluster`](modules/aws/ecs-cluster) | AWS | stable | ECS cluster with Container Insights and Fargate capacity providers |
 | [`aws/ecs-service`](modules/aws/ecs-service) | AWS | stable | Fargate/EC2 ECS service + task definition, optional load balancer |
 | [`aws/firehose`](modules/aws/firehose) | AWS | stable | Kinesis Firehose delivery stream to S3 with buffering + compression |
+| [`aws/iam-groups`](modules/aws/iam-groups) | AWS | **beta** | IAM permission-tier groups (admins, powerusers, readonly, custom) with MFA enforced and a strong password policy |
 | [`aws/iam-role`](modules/aws/iam-role) | AWS | stable | IAM role with composable trust policy, managed + inline policies |
+| [`aws/iam-users`](modules/aws/iam-users) | AWS | **beta** | Human IAM users from a map — group membership, single-use console passwords, no access keys |
 | [`aws/s3-bucket`](modules/aws/s3-bucket) | AWS | stable | S3 bucket with encryption, versioning, public access block, lifecycle |
 | [`aws/sns`](modules/aws/sns) | AWS | stable | SNS topic with SSE, optional FIFO, and inline subscriptions |
 | [`aws/sqs`](modules/aws/sqs) | AWS | stable | SQS queue with SSE, FIFO, and dead-letter redrive |
