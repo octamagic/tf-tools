@@ -1,0 +1,4 @@
+# Catalog metadata — consumed by scripts/gen_catalog.py. Keep summary to one line.
+provider: AWS
+status: beta
+summary: IAM permission-tier groups (admins, powerusers, readonly, custom) with MFA enforced and a strong password policy

@@ -1,0 +1,4 @@
+# Catalog metadata — consumed by scripts/gen_catalog.py. Keep summary to one line.
+provider: AWS
+status: beta
+summary: IAM Access Analyzer — free external-access findings, optional paid unused-access analysis
